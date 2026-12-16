@@ -6,7 +6,7 @@ This repository contains our single cell RNAseq data of the [ARKO project](https
 ![Single-Cell UMAP Visualizer each sample](./img/umap_adata_clusters_each_sample.png)
 
 | Nomenclature | Treatment | Tissue |
-| :--- | :--- |
+| :--- | :--- | :--- |
 | **TY_2w_whole_prostate** (or TYA_2w_whole_prostate) | Tamoxifen 2 weeks | whole prostate |
 | **TY-Cast_2w_whole_prostate** (or TYA-Cast_2w_whole_prostate) | Tamoxifen 2 weeks; castration 2 weeks | whole prostate |
 | **TY_4w_Anterior** (or TYA_4w_Anterior) | Tamoxifen 4 weeks | Anterior prostate |
