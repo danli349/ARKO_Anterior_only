@@ -1,0 +1,388 @@
+{
+  "fileVersions": {
+    "inMeta": {
+      "fname": "/mnt/d/R/seurat/ARKO_project_Dong_Gao/4 weeks/cb_workspace/cellbrowser_raw_data/meta.tsv",
+      "md5": "06a5de7d84",
+      "size": 3053103,
+      "mtime": "2026-12-16 16:59:28"
+    },
+    "colors:sample": {
+      "fname": "/mnt/d/R/seurat/ARKO_project_Dong_Gao/4 weeks/cb_workspace/cellbrowser_raw_data/cellbrowser_raw_data/sample_colors.tsv",
+      "md5": "8dc84a3581",
+      "size": 186,
+      "mtime": "2026-12-16 16:31:54"
+    },
+    "colors:CellType": {
+      "fname": "/mnt/d/R/seurat/ARKO_project_Dong_Gao/4 weeks/cb_workspace/cellbrowser_raw_data/cellbrowser_raw_data/CellType_colors.tsv",
+      "md5": "be10ab531d",
+      "size": 230,
+      "mtime": "2026-12-16 16:09:17"
+    },
+    "outMeta": {
+      "fname": "my_interactive_portal/ARKO_Anterior_only/meta.tsv",
+      "md5": "06a5de7d84",
+      "size": 3053103,
+      "mtime": "2026-12-16 16:59:32"
+    },
+    "inMatrix": {
+      "fname": "/mnt/d/R/seurat/ARKO_project_Dong_Gao/4 weeks/cb_workspace/cellbrowser_raw_data/exprMatrix.tsv.gz",
+      "md5": "f7ad0294d9",
+      "size": 706876592,
+      "mtime": "2026-12-16 16:52:17"
+    },
+    "exprMatrix": {
+      "fname": "my_interactive_portal/ARKO_Anterior_only/exprMatrix.json",
+      "md5": "1e507bfad9",
+      "size": 686484,
+      "mtime": "2026-12-16 17:03:20"
+    },
+    "outMatrix": {
+      "fname": "my_interactive_portal/ARKO_Anterior_only/exprMatrix.tsv.gz",
+      "md5": "f7ad0294d9",
+      "size": 706876592,
+      "mtime": "2026-12-16 16:59:43"
+    },
+    "conf": {
+      "fname": "/mnt/d/R/seurat/ARKO_project_Dong_Gao/4 weeks/cb_workspace/cellbrowser_raw_data/cellbrowser.conf",
+      "md5": "4924c66a01",
+      "size": 1074,
+      "mtime": "2026-12-16 16:59:28"
+    }
+  },
+  "sampleCount": 60927,
+  "matrixWasFiltered": false,
+  "metaFields": [
+    {
+      "name": "cellId",
+      "label": "cellId",
+      "type": "uniqueString",
+      "maxSize": 18,
+      "diffValCount": 60927,
+      "md5": "8408f50b8e"
+    },
+    {
+      "name": "CellType",
+      "label": "CellType",
+      "type": "enum",
+      "colors": [
+        "279e68",
+        "aa40fc",
+        "ff7f0e",
+        "8c564b",
+        "b5bd61",
+        "17becf",
+        "d62728",
+        "e377c2",
+        "1f77b4",
+        "aec7e8",
+        "ffbb78"
+      ],
+      "valCounts": [
+        [
+          "Basal",
+          20560
+        ],
+        [
+          "Wnt+ Mesenchymal",
+          14027
+        ],
+        [
+          "Luminal CR2V",
+          7573
+        ],
+        [
+          "Igf+ Mesenchymal",
+          5419
+        ],
+        [
+          "Macrophage",
+          2593
+        ],
+        [
+          "T cells",
+          2591
+        ],
+        [
+          "Seminal Vesicle",
+          2485
+        ],
+        [
+          "Smooth Muscle",
+          1965
+        ],
+        [
+          "Luminal 1",
+          1762
+        ],
+        [
+          "Endothelial",
+          1705
+        ],
+        [
+          "Neural",
+          247
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 11,
+      "md5": "d48f52f50c"
+    },
+    {
+      "name": "sample",
+      "label": "sample",
+      "type": "enum",
+      "colors": [
+        "ff7f0e",
+        "d62728",
+        "8c564b",
+        "aa40fc",
+        "279e68",
+        "1f77b4"
+      ],
+      "valCounts": [
+        [
+          "TY-Cast_2w_whole_prostate",
+          11466
+        ],
+        [
+          "TYA_2w_whole_prostate",
+          11351
+        ],
+        [
+          "TYA_4w_Anterior",
+          10662
+        ],
+        [
+          "TYA-Cast_2w_whole_prostate",
+          10548
+        ],
+        [
+          "TY_4w_Anterior",
+          8549
+        ],
+        [
+          "TY_2w_whole_prostate",
+          8351
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 6,
+      "md5": "aa66cd8eee"
+    }
+  ],
+  "matrixArrType": "Float32",
+  "labelField": "CellType",
+  "coords": [
+    {
+      "name": "coords_0",
+      "shortLabel": "UMAP",
+      "md5": "306f9ea9da",
+      "gzip": true,
+      "minX": -6.2093697,
+      "maxX": 20.603298,
+      "minY": -8.311532,
+      "maxY": 18.51189,
+      "type": "Float32",
+      "textFname": "UMAP.coords.tsv.gz",
+      "labelMd5": "d41d8cd98f"
+    }
+  ],
+  "hasFiles": [
+    "datasetDesc"
+  ],
+  "topMarkers": {
+    "Luminal 1": [
+      "Pbsn",
+      "Tgm4",
+      "Dnajc10",
+      "Gm5615",
+      "9530053A07Rik"
+    ],
+    "Luminal CR2V": [
+      "gene_name_EYFP",
+      "Krt19",
+      "Krt8",
+      "Cystm1",
+      "Epcam"
+    ],
+    "Basal": [
+      "Fxyd3",
+      "Krt15",
+      "Krt14",
+      "Sfn",
+      "Lgals7"
+    ],
+    "Seminal Vesicle": [
+      "Cldn3",
+      "Pate4",
+      "Krt18",
+      "Clu",
+      "Svs5"
+    ],
+    "Wnt+ Mesenchymal": [
+      "Lgals1",
+      "Gsn",
+      "Mgp",
+      "Bgn",
+      "Nbl1"
+    ],
+    "Igf+ Mesenchymal": [
+      "Dcn",
+      "Serping1",
+      "Gsn",
+      "Fbln1",
+      "Lum"
+    ],
+    "Smooth Muscle": [
+      "Cald1",
+      "Acta2",
+      "Myh11",
+      "Tagln",
+      "Myl9"
+    ],
+    "Macrophage": [
+      "Cd74",
+      "H2-Aa",
+      "H2-Eb1",
+      "H2-Ab1",
+      "Cd83"
+    ],
+    "T cells": [
+      "H2-K1",
+      "Cd52",
+      "Tmsb10",
+      "Dennd4a",
+      "Vps37b"
+    ],
+    "Endothelial": [
+      "Pecam1",
+      "Ptprb",
+      "Cdh5",
+      "Tcf4",
+      "Ebf1"
+    ],
+    "Neural": [
+      "Csmd1",
+      "Slc35f1",
+      "Nkain2",
+      "Plp1",
+      "Scn7a"
+    ]
+  },
+  "markers": [
+    {
+      "name": "markers_0",
+      "shortLabel": "Cluster Markers",
+      "clusterList": [
+        "Luminal 1",
+        "Luminal CR2V",
+        "Basal",
+        "Seminal Vesicle",
+        "Wnt+ Mesenchymal",
+        "Igf+ Mesenchymal",
+        "Smooth Muscle",
+        "Macrophage",
+        "T cells",
+        "Endothelial",
+        "Neural"
+      ]
+    }
+  ],
+  "quickGenes": [
+    [
+      "Pbsn",
+      "Luminal 1"
+    ],
+    [
+      "Tgm4",
+      "Luminal 1"
+    ],
+    [
+      "gene_name_EYFP",
+      "Luminal CR2V"
+    ],
+    [
+      "Krt19",
+      "Luminal CR2V"
+    ],
+    [
+      "Fxyd3",
+      "Basal"
+    ],
+    [
+      "Krt15",
+      "Basal"
+    ],
+    [
+      "Cldn3",
+      "Seminal Vesicle"
+    ],
+    [
+      "Pate4",
+      "Seminal Vesicle"
+    ],
+    [
+      "Lgals1",
+      "Wnt+ Mesenchymal"
+    ],
+    [
+      "Gsn",
+      "Wnt+ Mesenchymal"
+    ],
+    [
+      "Dcn",
+      "Igf+ Mesenchymal"
+    ],
+    [
+      "Serping1",
+      "Igf+ Mesenchymal"
+    ],
+    [
+      "Cald1",
+      "Smooth Muscle"
+    ],
+    [
+      "Acta2",
+      "Smooth Muscle"
+    ],
+    [
+      "Cd74",
+      "Macrophage"
+    ],
+    [
+      "H2-Aa",
+      "Macrophage"
+    ],
+    [
+      "H2-K1",
+      "T cells"
+    ],
+    [
+      "Cd52",
+      "T cells"
+    ],
+    [
+      "Pecam1",
+      "Endothelial"
+    ],
+    [
+      "Ptprb",
+      "Endothelial"
+    ],
+    [
+      "Csmd1",
+      "Neural"
+    ],
+    [
+      "Slc35f1",
+      "Neural"
+    ]
+  ],
+  "shortLabel": "ARKO_Anterior_only",
+  "defColorField": "CellType",
+  "dotplotCache": "dotplotCache.json",
+  "name": "ARKO_Anterior_only",
+  "firstBuildTime": "2026-12-16T12:03:27.929969",
+  "lastBuildTime": "2026-12-16T12:03:27.929989",
+  "md5": "99ff2c3252"
+}
