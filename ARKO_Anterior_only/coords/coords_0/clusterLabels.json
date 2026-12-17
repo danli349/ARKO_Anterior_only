@@ -1,11 +1,6 @@
 {
   "labels": [
     [
-      12.705810567062825,
-      6.182202677702308,
-      "Luminal CR2V"
-    ],
-    [
       5.643020169074615,
       -1.412585510691961,
       "Igf+ Mesenchymal"
@@ -31,8 +26,8 @@
       "Basal"
     ],
     [
-      16.681700058394163,
-      2.6833872860502836,
+      16.779883556787926,
+      2.7234609602484507,
       "Luminal 1"
     ],
     [
@@ -46,27 +41,44 @@
       "T cells"
     ],
     [
-      7.467060302472686,
-      7.087629875790674,
+      7.458143349366362,
+      7.0887415918202645,
       "Seminal Vesicle"
+    ],
+    [
+      11.995033001710373,
+      8.560157160775377,
+      "Luminal 2"
     ],
     [
       19.39748648837209,
       -0.2403730438688955,
       "Neural"
+    ],
+    [
+      13.238510365833337,
+      5.894271460566666,
+      "Luminal CR"
+    ],
+    [
+      12.48625470883534,
+      5.263095035441767,
+      "Luminal V"
     ]
   ],
   "order": [
-    "Luminal CR2V",
-    "Luminal 1",
-    "Neural",
-    "Wnt+ Mesenchymal",
     "Igf+ Mesenchymal",
     "Smooth Muscle",
     "Seminal Vesicle",
-    "Basal",
-    "T cells",
+    "Luminal 2",
+    "Luminal CR",
+    "Luminal V",
+    "Luminal 1",
+    "Neural",
+    "Wnt+ Mesenchymal",
+    "Endothelial",
     "Macrophage",
-    "Endothelial"
+    "T cells",
+    "Basal"
   ]
 }
